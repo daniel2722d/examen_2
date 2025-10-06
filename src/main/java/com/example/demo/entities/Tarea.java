@@ -2,18 +2,20 @@ package com.example.demo.entities;
 
 public class Tarea {
     private Long id;
-    private String titulo;
+    private String title;
     private String fecha;
-    private String estado;
+    private String status;
 
     public Tarea(Long id) {
         this.id = id;
     }
+
     public Tarea(String titulo, Long id, String fecha, String estado) {
-        this.titulo = titulo;
+        this.title = title;
         this.id = id;
         this.fecha = fecha;
-        this.estado = estado;
+        this.status = status;
+
     }
 
     public Long getId() {
@@ -24,12 +26,12 @@ public class Tarea {
         this.id = id;
     }
 
-    public String getTitulo() {
-        return titulo;
+    public String getTitle() {
+        return title;
     }
 
-    public void setTitulo(String titulo) {
-        this.titulo = titulo;
+    public void setTitle(String title) {
+        this.title = title;
     }
 
     public String getFecha() {
@@ -40,11 +42,14 @@ public class Tarea {
         this.fecha = fecha;
     }
 
-    public String getEstado() {
-        return estado;
+    public String getStatus() {
+        return status;
     }
 
-    public void setEstado(String estado) {
-        this.estado = estado;
+    public void setStatus(String status) {
+        this.status = status;
     }
 }
+
+
+
